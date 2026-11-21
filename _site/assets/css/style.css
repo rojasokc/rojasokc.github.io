@@ -447,3 +447,44 @@ padding:70px 20px;
         order: 2; /* imagen debajo */
     }
 }
+
+
+
+
+/* Icono de WhatsApp en el menú */
+.whatsapp-icon-menu {
+    color: #25D366;
+    font-size: 1.25rem;
+}
+
+
+/* WhatsApp en el pie de página */
+.footer-whatsapp {
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+.footer-whatsapp a {
+    color: #25D366;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer-whatsapp a i {
+    font-size: 1.35rem;
+}
+
+.footer-whatsapp a:hover {
+    color: #5bea8c;
+    text-decoration: underline;
+}
+
+/* WhatsApp en el menú principal */
+.whatsapp-icon-menu {
+    color: #25D366;
+    font-size: 1.25rem;
+}
+
