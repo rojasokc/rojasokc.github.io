@@ -488,3 +488,60 @@ padding:70px 20px;
     font-size: 1.25rem;
 }
 
+
+
+/* ===== RED TECNOLÓGICA SVG DE LILIANA ===== */
+
+.liliana-fondo {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* La decoración ocupa el lateral derecho */
+
+.liliana-red-svg {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 0;
+  bottom: 0;
+
+  width: 320px;
+  height: 100%;
+
+  pointer-events: none;
+  overflow: hidden;
+  opacity: .75;
+}
+
+/* El SVG conserva sus líneas y nodos discretos */
+
+.liliana-red-svg svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Fondo limpio para las secciones */
+
+.liliana-fondo > section {
+  position: relative;
+  z-index: 0;
+}
+
+/* En pantallas pequeñas, reducir la decoración */
+
+@media (max-width: 768px) {
+  .liliana-red-svg {
+    width: 155px;
+    opacity: .35;
+  }
+}
+
+@media (max-width: 480px) {
+  .liliana-red-svg {
+    width: 100px;
+    opacity: .22;
+  }
+}
